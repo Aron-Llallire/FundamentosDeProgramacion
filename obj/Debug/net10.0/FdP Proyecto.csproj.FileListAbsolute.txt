@@ -1,0 +1,14 @@
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\bin\Debug\net10.0\FdP Proyecto.exe
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\bin\Debug\net10.0\FdP Proyecto.deps.json
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\bin\Debug\net10.0\FdP Proyecto.runtimeconfig.json
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\bin\Debug\net10.0\FdP Proyecto.dll
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\bin\Debug\net10.0\FdP Proyecto.pdb
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.AssemblyInfoInputs.cache
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.AssemblyInfo.cs
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.csproj.CoreCompileInputs.cache
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.dll
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\refint\FdP Proyecto.dll
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.pdb
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\FdP Proyecto.genruntimeconfig.cache
+C:\Users\ojmn_\OneDrive\Escritorio\FdP Proyecto\obj\Debug\net10.0\ref\FdP Proyecto.dll
